@@ -1,32 +1,241 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
-<head>
+ <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" 
-    content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="//www.pinterest.com/pin/57772807695405521/" type="image/x-icon">
-    <title>Document</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0"> 
+    <title>Sweet Oak Bakery | Fresh Sourdough & Custom Cakes</title>
+    <link rel="stylesheet" href="styles.css">
+
 </head>
-     <body>
-        <H1 style="color: rgb(253, 164, 49);">  Sign in to your account</H1>
+ 
+<body>
+ 
+    <!-- Header and Navigation -->
+<header>
+        <a href="index.html">
+            <img class="logo" src="images/logo.png"
+          alt="Sweet Oak Bakery logo">
+</a>
+ 
+        <button class="menu-toggle"
 
-        </H1> 
-      <div>
-        <form style="color: aqua;">
-            <label for="Username/email">email</label>
-            <input type="email" id="email" placeholder="e.g xyz123@gmail.com">
-            <br>
+                aria-expanded="false"
 
-            <label for="passcode">Password</label>
-            <input type=" password" id="passcode" placeholder="vwufgduh7736bd@">
+                aria-controls="primary-nav">
 
-            <br>
-            <button type="submit">Sign in</button>
-            
-        </form>
-     
-             </div>
-    
+            Menu
+</button>
+ 
+        <nav id="primary-nav" class="nav-links">
+ 
+            <a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="contact.html">Contact</a>
+ 
+        </nav>
+ 
+    </header>
+ 
+    <!-- Main Content -->
+<main>
+ 
+        <!-- Hero Section -->
+<section class="hero">
+ 
+            <div class="hero-text">
+ 
+                <h1>Sweet Oak Bakery</h1>
+ 
+                <p>
+
+                    Handmade sourdough, pastries, and custom cakes
+
+                    baked fresh every morning in the heart of your
+
+                    neighborhood. Stop in, say hello, and taste
+
+                    the difference a small batch makes.
+</p>
+ 
+                <a href="contact.html" class="button">
+
+                    Contact Us
+</a>
+ 
+            </div>
+ 
+            <img src="images/hero-bread.jpg"
+
+                 alt="Fresh-baked sourdough loaf with an open, airy crumb.">
+ 
+        </section>
+ 
+        <!-- Today at Sweet Oak -->
+<section class="intro">
+ 
+            <h2>Today at Sweet Oak</h2>
+ 
+            <p>
+
+                Every loaf and pastry is made from scratch,
+
+                in small batches, using local flour and real butter.
+
+                We open early and sell out early — call ahead
+
+                if you have your heart set on something.
+</p>
+ 
+        </section>
+ 
+        <!-- Featured Items -->
+<section class="featured">
+ 
+            <h2>Featured Items</h2>
+ 
+            <p>
+
+                A few of the favorites our regulars ask for by name.
+</p>
+ 
+            <div class="product-container">
+ 
+                <article class="product-card">
+ 
+                    <img src="images/hero-bread.jpg"
+
+                         alt="Fresh-baked sourdough loaf with an open, airy crumb.">
+ 
+                    <h3>Classic Sourdough Loaf</h3>
+ 
+                    <p>
+
+                        Crackling crust, open crumb,
+
+                        naturally leavened. 
+                    <div class="price">
+                        <i class="fa-solid fa-dollar-sign price-icon"></i>
+                        <span>$8.00</span>
+                    </div>
+</p>
+ 
+                </article>
+ 
+                <article class="product-card">
+ 
+                    <img src="images/cinnamon-buns.jpg"
+
+                         alt="Tray of glazed cinnamon morning buns.">
+ 
+                    <h3>Cinnamon Morning Buns</h3>
+ 
+                    <p>
+
+                        Laminated dough, brown-butter cinnamon,
+
+                        cream-cheese glaze. 
+                        <div class="price">
+                            <i class="fa-solid fa-dollar-sign price-icon"></i>
+                            <span>$4.50</span>
+                        </div>
+</p>
+ 
+                </article>
+ 
+                <article class="product-card">
+ 
+                    <img src="images/custom-cake.jpg"
+
+                         alt="Custom decorated celebration cake with fresh flowers.">
+ 
+                    <h3>Custom Celebration Cakes</h3>
+ 
+                    <p>
+
+                        Made to order for birthdays, weddings,
+
+                        and events. Starting at 
+                        <div class="price">
+                            <i class="fa-solid fa-dollar-sign price-icon">
+                        </i>
+                            <span>$45.00</span>
+                        </div>
+</p>
+ 
+                </article>
+ 
+            </div>
+ 
+        </section>
+ 
+        <!-- Visit Us -->
+<section class="visit">
+ 
+            <h2>Visit Us</h2>
+ 
+            <img src="images/storefront.jpg"
+
+                 alt="Sweet Oak Bakery storefront on Maple Street.">
+ 
+            <p>
+
+                214 Maple Street, Riverton — Tuesday through
+
+                Saturday, 7:00 a.m. to 2:00 p.m., or until we sell out.
+
+                Closed Sunday and Monday.
+</p>
+ 
+        </section>
+ 
+        <!-- Contact -->
+<section class="contact">
+ 
+            <h2>Get in Touch</h2>
+ 
+            <p>
+
+                Have a question about a custom cake or a large order?
+
+                Call <a href="tel:0503204603">(050) 320-4603</a>
+
+                or email
+<a href="mailto:hello@sweetoakbakery.example">
+
+                    hello@sweetoakbakery.example
+</a>,
+
+                or visit the Contact page.
+</p>
+ 
+            <a href="contact.html" class="button">
+
+                Contact Us
+</a>
+ 
+        </section>
+ 
+    </main>
+ 
+    <!-- Footer -->
+<footer>
+ 
+        <p>Sweet Oak Bakery</p>
+ 
+        <p>Tuesday – Saturday: 7:00 a.m. – 2:00 p.m.</p>
+ 
+        <p>Closed Sunday and Monday.</p>
+ 
+        <p>Follow us on social media.</p>
+ 
+        <p>&copy; 2026 Sweet Oak Bakery. All rights reserved.</p>
+ 
+    </footer>
+ 
 </body>
 </html>
+
+ 
